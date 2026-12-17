@@ -40,7 +40,13 @@ Tech: React.js · JavaScript · Tailwind CSS · Node.js · Express.js · MongoDB
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vickyb01&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
 
 
-<img src="https://streak-stats.demolab.com?user=vickyb01&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" /></div><h2 align="center">📈 Contribution Activity</h2><div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=vickyb01&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution activity graph" /></div><h2 align="center">🐍 Contribution Snake</h2><div align="center"><img src="https://raw.githubusercontent.com/vickyb01/vickyb01/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation" /></div><h2 align="center">🤝 Connect With Me</h2><div align="center"><a href="https://www.linkedin.com/in/vickybhelave/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<img src="https://streak-stats.demolab.com?user=vickyb01&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" /></div><h2 align="center">📈 Contribution Activity</h2>
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/409ba5/vickyb01"
+       alt="Vicky's GitHub Contributions"
+       width="100%" />
+</div><h2 align="center">🐍 Contribution Snake</h2><div align="center"><img src="https://raw.githubusercontent.com/vickyb01/vickyb01/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation" /></div><h2 align="center">🤝 Connect With Me</h2><div align="center"><a href="https://www.linkedin.com/in/vickybhelave/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://wa.me/919272150600"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 <a href="mailto:bhelavevicky66@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/vickyb01"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
